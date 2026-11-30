@@ -59,3 +59,44 @@ $ dart bin/cli.dart search Dart Programming
 Looking up articles about "Dart Programming". Please wait.
 Here ya go!
 (Pretend this is an article about "Dart Programming")
+
+#Ejercicio 3
+
+#Añadir dependencia al pubspec
+dart pub get
+
+#Crear funcion asincrona getWikipediaArticle
+#Integrarla con searchWikipedia
+
+#Adaptar Main
+
+#Probar
+
+dart run bin/cli.dart wikipedia "Dart_(programming_language)"
+dart run bin/cli.dart wikipedia
+Please provide an article title.
+
+#Ejercicio 4
+
+#Ir a /dartpedia y crear paquete
+dart create -t package command_runner
+
+Created project command_runner in command_runner! In order to get started, run the following commands:
+
+cd command_runner
+dart run example/command_runner_example.dart
+
+#Cambiar placeholder
+
+#Cambiar command_runner/lib/src/command_runner_base.dart
+#Añadir import del base y cambiar Main
+
+#Añadir dependencia en el pubspec
+command_runner:
+    path: ../command_runner # Points to your local command_runner package
+
+#dart pub get
+
+#Probar el comando en /cli
+dart run bin/cli.dart wikipedia Computer_programming
+CommandRunner received arguments: [wikipedia, Computer_programming]
