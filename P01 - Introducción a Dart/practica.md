@@ -100,3 +100,16 @@ command_runner:
 #Probar el comando en /cli
 dart run bin/cli.dart wikipedia Computer_programming
 CommandRunner received arguments: [wikipedia, Computer_programming]
+
+#Ejercicio 5
+
+#Crear arguments.dart en command_runner
+#Definir opciones y ArgResults
+#Exportar arguments
+#Cambiar Main
+
+#Probar
+dart run bin/cli.dart
+Defined option: verbose
+Usage: -v,--verbose: Display extra logging information.
+
