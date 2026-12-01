@@ -170,4 +170,17 @@ ArgumentException: The first word of input must be a command.
 #Extend your app with enums and extensions
 ##Ejericio 8
 
+#Task 1
+#Crear archivo console.dart en command_runner
+#Añadir métodos
 
+#Task 2
+#Añadir codigo para extension de String en console.dart
+
+#Task 3
+#Exportar console.dart
+
+#Task 4
+#Actualizar el ejemplo en command_runner
+#Probar dart run example/command_runner_example.dart echo "hello world goodbye"
+hello world goodbye (Sale en colorinchis)
