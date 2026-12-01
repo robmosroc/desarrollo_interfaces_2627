@@ -113,3 +113,31 @@ dart run bin/cli.dart
 Defined option: verbose
 Usage: -v,--verbose: Display extra logging information.
 
+#Ejercicio 6
+
+#Task 1
+#Crear clase abstracta CliElement en command_runner
+#Actualizar Option para que extiendadd CliElement
+
+#Task 2
+#Añadir imports
+#Modificar Command
+#Añadir run
+#Actualizar ArgResults
+
+#Task 3
+#Actualizar placeholder CommanRunner
+#Actualizar exports en command_runner.dart
+
+#Task 4
+#Crear HelpCommand
+
+#Task 5
+#Actualizar cli.dart
+
+#Task 6
+#Probar dart run bin/cli.dart help
+
+dart run bin/cli.dart help
+Usage: dart bin/cli.dart <command> [commandArg?] [...options?]
+ help:  Prints usage information to the command line.
