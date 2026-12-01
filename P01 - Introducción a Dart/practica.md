@@ -141,3 +141,33 @@ Usage: -v,--verbose: Display extra logging information.
 dart run bin/cli.dart help
 Usage: dart bin/cli.dart <command> [commandArg?] [...options?]
  help:  Prints usage information to the command line.
+
+
+#Handle errors gracefully
+##Ejercicio 7
+
+#Task 1
+#Crear exceptions.dart que extiende FormatException
+
+#Task 2
+#Añadir imports en command_runner_base
+#Añadir onError en CommandRunner
+#Añadir try/catch en run
+#Añadir validaciones en Parse
+
+#Task 3
+#Update cli.dart to use the new error handling
+
+#Task 4
+#Añadir exceptions al export
+
+#Task 5
+#Probar el manejo de errores
+
+$ dart run bin/cli.dart invalid_command
+ArgumentException: The first word of input must be a command.
+
+#Extend your app with enums and extensions
+##Ejericio 8
+
+

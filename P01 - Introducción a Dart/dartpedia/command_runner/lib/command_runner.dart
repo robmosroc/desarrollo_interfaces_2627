@@ -5,6 +5,7 @@ import 'dart:collection';
 export 'src/arguments.dart';
 export 'src/command_runner_base.dart';
 export 'src/help_command.dart';
+export 'src/exceptions.dart';
 
 /// A simple command runner to handle command-line arguments.
 ///
