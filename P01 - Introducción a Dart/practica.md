@@ -408,3 +408,4 @@ hello world goodbye
 ```
 
 El texto aparece con colores en la consola (los colorinchis, vaya).
+
